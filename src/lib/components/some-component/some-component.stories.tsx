@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { objectValuesToControls } from '../../storybook-utils'
 import { SomeComponent } from "./some-component";
 
 // More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
