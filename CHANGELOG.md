@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.0](https://github.com/SofteraPl/second-library/compare/v1.0.0...v1.1.0) (2025-07-25)
+
+
+### Features
+
+* improved workflow ([cc4de27](https://github.com/SofteraPl/second-library/commit/cc4de27674a0869296d75ccb32bb0cb52341c4ba))
+* SomeComponent improved ([ae2acc0](https://github.com/SofteraPl/second-library/commit/ae2acc0e2e144cc4ede398aa9cdcfa56197f4a5f))
+* SomeComponent improved more ([e061cb1](https://github.com/SofteraPl/second-library/commit/e061cb1ceb8410e30fd7d221f665d024b4b69b18))
+
 ## [3.0.1](https://github.com/IgnacioNMiranda/vite-component-library-template/compare/v3.0.0...v3.0.1) (2025-06-22)
 
 
