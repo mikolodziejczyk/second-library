@@ -1,28 +1,9 @@
+## second-library
 
-# ⚛️⚡ Vite + React + Typescript Component Library Template
+A project for testing the procedure of creating and publishing a node module in GitHub NPM registry.
+`./Prepare.md`- how to prepare the library for publishing
+Publish procedure - see below.
 
-This is a test of publishing as a node module into github.
-
-## Features
-
-- ♥️ [Node 22](https://nodejs.org/en/download)
-- ⚛️ [React 19](https://reactjs.org/)
-- 📚 [Storybook 9](https://storybook.js.org/) - Components preview
-- 🖌️ [Tailwind CSS 4](https://tailwindcss.com/)
-- ⏩ [Vite](https://vitejs.dev/) - Run and build the project blazingly fast!
-- ⚡ [Vitest](https://vitest.dev/) - Components Unit Testing
-- 📐 [Biome](https://biomejs.dev/) - Formatting and Linting
-- 🌟 [Typescript](https://www.typescriptlang.org/)
-- 🐶 [Husky](https://typicode.github.io/husky) & [Lint Staged](https://www.npmjs.com/package/lint-staged) - Pre-commit Hooks
-- ⏰ [Release Please](https://github.com/googleapis/release-please) — Generate the changelog with the release-please workflow
-- 👷 [Github Actions](https://github.com/features/actions) — Releasing versions to NPM
-- Initial components setup using [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)
-
-## Getting Started
-
-1. Create a new repository using this one as template
-2. Clone your repo
-3. Install dependencies with `pnpm i` (first run `corepack enable` to enable pnpm)
 
 ## Main Scripts
 
@@ -40,10 +21,63 @@ Always prepending pnpm:
 
 I created a post explaning how to set up this library and publish it to a package registry! You can read it [here](https://igna.hashnode.dev/vite-react-typescript-component-library-template-setup-explanation).
 
-## Author
+## Repository
 
-[Ignacio Miranda Figueroa](https://www.linkedin.com/in/ignacio-miranda-figueroa/)
+The repository to which the node module is published will be:
 
-## License
+`https://npm.pkg.github.com`
 
-[MIT](LICENSE)
+## Publish procedure
+
+
+### Conventional commit
+
+You can have one or more conventional commits that prepare a release.
+
+```
+feat: ThirdComponent added
+fix: handle null input in utils
+fix(api): correct status code
+```
+
+### release-please prepares a pull request
+
+After each commit, release-please creates its own new commit like:
+chore(main): release 1.3.0
+in its own branch (the name is something like release-please--branches--main--components--second-library).
+
+The release commit includes changes to:
+package.json
+CHANGELOG.md
+
+Then release-please makes a pull request in GitHub, it is visible in "pull requests" tab.
+
+### merging the pull request - release and package
+
+You enter here and merge the pull requests into the main branch (just by clicking a button).
+
+You get the suggested commit:
+
+Commit message: Merge pull request #4 from SofteraPl/release-please--branches--main--components--second-library
+Extended description: chore(main): release 1.3.1
+
+Now the full release-please script is launched and you get an e-mail.
+
+#### release
+
+The CI script (release-please) publishes a release.
+
+You see the release in the releases window, e.g.
+
+https://github.com/SofteraPl/second-library/releases
+
+#### package
+
+At the same time a new package is published with the new version.
+
+https://github.com/orgs/SofteraPl/packages?repo_name=second-library
+
+
+### Refresh
+
+You should refresh your main branch in VSC to get this release commit.
