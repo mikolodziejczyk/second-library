@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/SofteraPl/second-library/compare/v1.1.0...v1.2.0) (2025-07-25)
+
+
+### Features
+
+* working publish ([9227729](https://github.com/SofteraPl/second-library/commit/92277290daa2435a98a7bc5ed308958e5a53db12))
+
 ## [1.1.0](https://github.com/SofteraPl/second-library/compare/v1.0.0...v1.1.0) (2025-07-25)
 
 
