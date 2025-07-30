@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.1](https://github.com/SofteraPl/second-library/compare/v1.3.0...v1.3.1) (2025-07-30)
+
+
+### Bug Fixes
+
+* SomeComponent gets clearer ([05a8038](https://github.com/SofteraPl/second-library/commit/05a803861a1d779fea510521b3879475b7a2c76b))
+* ThirdComponent added dot in text ([2c8dd4a](https://github.com/SofteraPl/second-library/commit/2c8dd4a6e6f496dc37390f96aeaa8504fd1e8f49))
+* ThirdComponent gets version ([0707391](https://github.com/SofteraPl/second-library/commit/0707391168be8399ab69c00a2e90f0c7b547c935))
+
 ## [1.3.0](https://github.com/SofteraPl/second-library/compare/v1.2.0...v1.3.0) (2025-07-30)
 
 
