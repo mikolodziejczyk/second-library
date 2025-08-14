@@ -81,3 +81,9 @@ https://github.com/orgs/SofteraPl/packages?repo_name=second-library
 ### Refresh
 
 You should refresh your main branch in VSC to get this release commit.
+
+## Plans
+
+- [x] add bootstrap support
+- [ ] remove UMD support
+- [ ] remove Biome, replace by ES Lint
