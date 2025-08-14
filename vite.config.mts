@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import type { UserConfigExport } from 'vite'
 import dts from 'vite-plugin-dts'
 import { configDefaults, defineConfig } from 'vitest/config'
-import { name } from './package.json'
+import pkg, { name } from './package.json'
 
 const app = async (): Promise<UserConfigExport> => {
   /**
@@ -30,7 +30,12 @@ const app = async (): Promise<UserConfigExport> => {
         fileName: format => `${formattedName}.${format}.js`,
       },
       rollupOptions: {
-        external: ['react', 'react/jsx-runtime', 'react-dom', 'tailwindcss', 'bootstrap', 'react-bootstrap'],
+        external: [
+          ...Object.keys(pkg.peerDependencies || {}),
+          'react/jsx-runtime',
+          'tailwindcss',
+          // old entries: // 'react', 'react/jsx-runtime', 'react-dom', 'tailwindcss', 'bootstrap', 'react-bootstrap'
+        ],
         output: {
           globals: {
             react: 'React',
