@@ -87,4 +87,33 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] add bootstrap support
 - [x] auto exclude peer dependencies from the bundle
 - [x] remove UMD support
-- [ ] remove Biome, replace by ES Lint
+- [x] remove Biome, replace by ES Lint
+    - [x] /.vscode - remove BIOME from files
+- [ ] Storybook - unmeet old deps
+    ```
+    .
+    └─┬ @storybook/test 8.6.14
+    ├── ✕ unmet peer storybook@^8.6.14: found 9.0.12
+    └─┬ @storybook/instrumenter 8.6.14
+        └── ✕ unmet peer storybook@^8.6.14: found 9.0.12
+    ```
+- [x] lint-stagged
+- [ ] and husky - install husky, test lint-stagged
+- [ ] reasonable ESLint rules, like no vars.
+- [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
+
+Force lint rules
+```
+/* eslint eqeqeq: "error", "no-var": "error", "prefer-const": "error", "dot-notation": "error", "prefer-template": "error" */
+```
+Bad code
+```
+// src/fixables.ts
+var v = 1;;                                // no-var (→ let) + no-extra-semi
+let neverReassigned = 2;                   // prefer-const (→ const)
+const obj = { one: 1 };                    // (object spacing/comma rules may tweak formatting)
+if (v == 1) console.log('ok')              // eqeqeq (safe → ===), semi (adds ;)
+const x = obj['one']                       // dot-notation (→ obj.one); semi (adds ;)
+console.log("sum is " + v + neverReassigned) // prefer-template (→ `sum is ${v}${neverReassigned}`)
+
+```

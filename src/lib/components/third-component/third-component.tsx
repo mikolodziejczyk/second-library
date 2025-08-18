@@ -1,6 +1,10 @@
 import "./third-component.scss";
 
 export function ThirdComponent() {
+  var a = 1;
+  // if (a == 2) console.log("test");
+  // let b: Array<string> = ["a"];
+  // var v = 1; // no-var (→ let) + no-extra-semi
   return (
     <>
       <div className="second-library-third-component">
