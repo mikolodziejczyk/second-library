@@ -89,17 +89,11 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] remove UMD support
 - [x] remove Biome, replace by ES Lint
     - [x] /.vscode - remove BIOME from files
-- [ ] Storybook - unmeet old deps
-    ```
-    .
-    └─┬ @storybook/test 8.6.14
-    ├── ✕ unmet peer storybook@^8.6.14: found 9.0.12
-    └─┬ @storybook/instrumenter 8.6.14
-        └── ✕ unmet peer storybook@^8.6.14: found 9.0.12
-    ```
+- [x] Storybook - unmeet old deps
 - [x] lint-stagged
 - [ ] and husky - install husky, test lint-stagged
-- [ ] reasonable ESLint rules, like no vars.
+- [ ] what "storybook build does
+- [ ] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
 - [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
 
 Force lint rules
