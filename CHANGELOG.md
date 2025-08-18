@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/SofteraPl/second-library/compare/v1.3.1...v1.3.2) (2025-08-18)
+
+
+### Bug Fixes
+
+* only ES modules ([c769198](https://github.com/SofteraPl/second-library/commit/c7691989ebf05472428ff8186bc5efa6b1697381))
+
 ## [1.3.1](https://github.com/SofteraPl/second-library/compare/v1.3.0...v1.3.1) (2025-07-30)
 
 
