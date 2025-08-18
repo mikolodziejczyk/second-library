@@ -10,6 +10,8 @@ permissions:
   issues: write
 
 name: release-please
+env:
+  DEBUG: "release-please*"
 jobs:
   release-please:
     runs-on: ubuntu-latest

@@ -26,7 +26,7 @@ const app = async (): Promise<UserConfigExport> => {
       lib: {
         entry: path.resolve(__dirname, 'src/lib/index.ts'),
         name: formattedName,
-        formats: ['es', 'umd'],
+        formats: ['es'], // ['es', 'umd'],
         fileName: format => `${formattedName}.${format}.js`,
       },
       rollupOptions: {

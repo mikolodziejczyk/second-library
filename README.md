@@ -86,5 +86,5 @@ You should refresh your main branch in VSC to get this release commit.
 
 - [x] add bootstrap support
 - [x] auto exclude peer dependencies from the bundle
-- [ ] remove UMD support
+- [x] remove UMD support
 - [ ] remove Biome, replace by ES Lint
