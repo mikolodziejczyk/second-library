@@ -90,11 +90,16 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] lint-stagged
 - [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
 - [x] format all files, format:check should pass
-- [ ] ESLint 
+- [x] ESLint 
 - [ ] and husky - install husky, test lint-stagged
-- [ ] what "storybook build does
+- [ ] what "storybook build" does?
 
 - [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
+Use fallback for env:
+```
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN-}
+```
+Test whether a module is published correctly.
 
 Force lint rules
 
