@@ -1,0 +1,4 @@
+# .prettierignore
+*.yml
+*.yaml
+*.md

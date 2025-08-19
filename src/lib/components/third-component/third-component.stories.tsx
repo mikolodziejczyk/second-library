@@ -1,9 +1,9 @@
-import type { Meta, StoryObj } from '@storybook/react-vite'
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { ThirdComponent } from "./third-component";
 
 // More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
 const meta = {
-  title: 'ThirdComponent',
+  title: "ThirdComponent",
   component: ThirdComponent,
   // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
   argTypes: {
@@ -11,13 +11,12 @@ const meta = {
     // variant: { options: objectValuesToControls(AT_BUTTON_VARIANT).options },
     // onClick: { action: 'clicked' },
   },
-} satisfies Meta<typeof ThirdComponent>
+} satisfies Meta<typeof ThirdComponent>;
 
-export default meta
-type Story = StoryObj<typeof meta>
+export default meta;
+type Story = StoryObj<typeof meta>;
 
 // More on args: https://storybook.js.org/docs/react/writing-stories/args
 export const Regular: Story = {
-  args: {
-  },
-}
+  args: {},
+};

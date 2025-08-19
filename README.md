@@ -4,7 +4,6 @@ A project for testing the procedure of creating and publishing a node module in 
 `./Prepare.md`- how to prepare the library for publishing
 Publish procedure - see below.
 
-
 ## Main Scripts
 
 Always prepending pnpm:
@@ -28,7 +27,6 @@ The repository to which the node module is published will be:
 `https://npm.pkg.github.com`
 
 ## Publish procedure
-
 
 ### Conventional commit
 
@@ -77,7 +75,6 @@ At the same time a new package is published with the new version.
 
 https://github.com/orgs/SofteraPl/packages?repo_name=second-library
 
-
 ### Refresh
 
 You should refresh your main branch in VSC to get this release commit.
@@ -88,7 +85,7 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] auto exclude peer dependencies from the bundle
 - [x] remove UMD support
 - [x] remove Biome, replace by ES Lint
-    - [x] /.vscode - remove BIOME from files
+  - [x] /.vscode - remove BIOME from files
 - [x] Storybook - unmeet old deps
 - [x] lint-stagged
 - [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
@@ -99,10 +96,13 @@ You should refresh your main branch in VSC to get this release commit.
 - [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
 
 Force lint rules
+
 ```
 /* eslint eqeqeq: "error", "no-var": "error", "prefer-const": "error", "dot-notation": "error", "prefer-template": "error" */
 ```
+
 Bad code
+
 ```
 // src/fixables.ts
 var v = 1;;                                // no-var (→ let) + no-extra-semi
@@ -114,8 +114,8 @@ console.log("sum is " + v + neverReassigned) // prefer-template (→ `sum is ${v
 
 ```
 
-
 ## Notes
 
 ### run lint-staged manually
+
 `pnpm dlx lint-staged`
