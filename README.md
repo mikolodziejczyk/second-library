@@ -89,7 +89,8 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] Storybook - unmeet old deps
 - [x] lint-stagged
 - [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
-- [ ] format all files, format:check should pass
+- [x] format all files, format:check should pass
+- [ ] ESLint 
 - [ ] and husky - install husky, test lint-stagged
 - [ ] what "storybook build does
 
