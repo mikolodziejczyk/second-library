@@ -91,9 +91,11 @@ You should refresh your main branch in VSC to get this release commit.
     - [x] /.vscode - remove BIOME from files
 - [x] Storybook - unmeet old deps
 - [x] lint-stagged
+- [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
+- [ ] format all files, format:check should pass
 - [ ] and husky - install husky, test lint-stagged
 - [ ] what "storybook build does
-- [ ] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
+
 - [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
 
 Force lint rules
@@ -111,3 +113,9 @@ const x = obj['one']                       // dot-notation (→ obj.one); semi (
 console.log("sum is " + v + neverReassigned) // prefer-template (→ `sum is ${v}${neverReassigned}`)
 
 ```
+
+
+## Notes
+
+### run lint-staged manually
+`pnpm dlx lint-staged`
