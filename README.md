@@ -79,6 +79,16 @@ https://github.com/orgs/SofteraPl/packages?repo_name=second-library
 
 You should refresh your main branch in VSC to get this release commit.
 
+## Environment preparation
+
+On a new machine, you need to set you GITHUB_TOKEN
+
+```
+[Environment]::SetEnvironmentVariable('GITHUB_TOKEN','ghp_your_token','User')
+```
+
+And then restart Visual Studio Code and all terminals inside (they save their variables).
+
 ## Plans
 
 - [x] add bootstrap support
