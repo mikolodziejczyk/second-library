@@ -101,17 +101,11 @@ And then restart Visual Studio Code and all terminals inside (they save their va
 - [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
 - [x] format all files, format:check should pass
 - [x] ESLint 
-- [ ] and husky - install husky, test lint-stagged
+- [ ] test whether a module is published correctly.
+- [ ] test husky - install husky, test lint-stagged
 - [ ] what "storybook build" does?
-- [ ] organize the component folder
-- [ ] analise how to prevent deploying to node
-
-- [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
-Use fallback for env:
-```
-//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN-}
-```
-Test whether a module is published correctly.
+- [ ] organize the component folder, we need to have a clear samples
+- [ ] analise how to prevent publishing to GitHub npm registry (when we don't want the module to be published)
 
 Force lint rules
 
