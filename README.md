@@ -93,6 +93,8 @@ You should refresh your main branch in VSC to get this release commit.
 - [x] ESLint 
 - [ ] and husky - install husky, test lint-stagged
 - [ ] what "storybook build" does?
+- [ ] organize the component folder
+- [ ] analise how to prevent deploying to node
 
 - [ ] WARN  Issue while reading "C:\VisualStudio\Test\second-library\.npmrc". Failed to replace env in config: ${GITHUB_TOKEN}
 Use fallback for env:
