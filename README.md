@@ -89,6 +89,11 @@ On a new machine, you need to set you GITHUB_TOKEN
 
 And then restart Visual Studio Code and all terminals inside (they save their variables).
 
+## Husky
+
+[Install and uninstall Husky](./husky.md)
+
+
 ## Plans
 
 - [x] add bootstrap support
@@ -101,30 +106,13 @@ And then restart Visual Studio Code and all terminals inside (they save their va
 - [x] reasonable ESLint rules, like no vars, test behaviour in editor and in commands
 - [x] format all files, format:check should pass
 - [x] ESLint 
-- [ ] test whether a module is published correctly.
-- [ ] test husky - install husky, test lint-stagged
+- [x] test whether a module is published correctly.
+- [x] test husky - install husky, test lint-stagged
 - [ ] what "storybook build" does?
 - [ ] organize the component folder, we need to have a clear samples
 - [ ] analise how to prevent publishing to GitHub npm registry (when we don't want the module to be published)
 
 Force lint rules
-
-```
-/* eslint eqeqeq: "error", "no-var": "error", "prefer-const": "error", "dot-notation": "error", "prefer-template": "error" */
-```
-
-Bad code
-
-```
-// src/fixables.ts
-var v = 1;;                                // no-var (→ let) + no-extra-semi
-let neverReassigned = 2;                   // prefer-const (→ const)
-const obj = { one: 1 };                    // (object spacing/comma rules may tweak formatting)
-if (v == 1) console.log('ok')              // eqeqeq (safe → ===), semi (adds ;)
-const x = obj['one']                       // dot-notation (→ obj.one); semi (adds ;)
-console.log("sum is " + v + neverReassigned) // prefer-template (→ `sum is ${v}${neverReassigned}`)
-
-```
 
 ## Notes
 
