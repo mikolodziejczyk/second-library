@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/SofteraPl/second-library/compare/v1.3.2...v1.3.3) (2025-08-21)
+
+
+### Bug Fixes
+
+* **CI:** environment var is used ([dd0fde1](https://github.com/SofteraPl/second-library/commit/dd0fde13cd442d2f7795265a3ac17911059d3ff2))
+
 ## [1.3.2](https://github.com/SofteraPl/second-library/compare/v1.3.1...v1.3.2) (2025-08-18)
 
 
