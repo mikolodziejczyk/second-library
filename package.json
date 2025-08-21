@@ -31,7 +31,8 @@
     "format:check": "prettier --check .",
     "test": "vitest",
     "test:cov": "vitest run --coverage",
-    "prepack": "json -f package.json -I -e \"delete this.devDependencies; delete this.dependencies\""
+    "prepack": "json -f package.json -I -e \"delete this.devDependencies; delete this.dependencies\"",
+    "prepare": "husky"
   },
   "devDependencies": {
     "@babel/core": "7.27.4",
