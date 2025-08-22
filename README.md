@@ -11,8 +11,8 @@ Always prepending pnpm:
 - `dev`: Bootstrap the Storybook preview with Hot Reload.
 - `build`: Builds the static storybook project.
 - `build:lib`: Builds the component library into the **dist** folder.
-- `lint`: Applies linting based on the rules defined in **biome.json**.
-- `format`: Formats files using the biome rules defined in **biome.json**.
+- `lint`: Applies linting based on the rules defined in **.eslintrc.json**, which include rules from RCA.
+- `format`: Formats files using the biome rules defined in **.prettierrc.json**.
 - `test`: Runs testing using watch mode.
 - `test:cov`: Runs testing displaying a coverage report.
 
@@ -108,13 +108,21 @@ And then restart Visual Studio Code and all terminals inside (they save their va
 - [x] ESLint 
 - [x] test whether a module is published correctly.
 - [x] test husky - install husky, test lint-stagged
-- [ ] what "storybook build" does?
 - [ ] organize the component folder, we need to have a clear samples
-- [ ] analise how to prevent publishing to GitHub npm registry (when we don't want the module to be published)
-
-Force lint rules
+  - [ ] organize it like the new my-componten-one
+  - [ ] write a proper story, with arguments
+  - [ ] how to reexport the default export
+- [x] analise how to prevent publishing to GitHub npm registry (when we don't want the module to be published)
+- [ ] prepare setup guide as a part of a monorepo
+- [ ] "storybook build" - test ways of publishing locally
+- [ ] play UI tests
 
 ## Notes
+
+### Removing workflows when published to monorepo
+
+Just remove all:
+`.github\workflows\release-please.yml`
 
 ### run lint-staged manually
 
