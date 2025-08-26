@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/SofteraPl/second-library/compare/v1.5.0...v1.5.1) (2025-08-26)
+
+
+### Bug Fixes
+
+* npmrc ([44cc2cd](https://github.com/SofteraPl/second-library/commit/44cc2cdeb1bc68cbe73f2090a7dbb8e3612eb5fd))
+
 ## [1.5.0](https://github.com/SofteraPl/second-library/compare/v1.4.0...v1.5.0) (2025-08-26)
 
 
