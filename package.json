@@ -7,14 +7,14 @@
     "type": "git",
     "url": "https://github.com/SofteraPl/second-library"
   },
-  "main": "./dist/second-library.umd.js",
+  "type": "module",
+  "main": "./dist/second-library.es.js",
   "module": "./dist/second-library.es.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/second-library.es.js",
-      "require": "./dist/second-library.umd.js"
+      "import": "./dist/second-library.es.js"
     },
     "./styles.css": "./dist/second-library.css"
   },

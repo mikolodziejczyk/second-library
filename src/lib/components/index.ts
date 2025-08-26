@@ -1,2 +1,2 @@
-export * from "./some-component/index";
-export * from "./third-component/index";
+export * from "./my-component-one/index";
+export * from "./my-component-two/index";
