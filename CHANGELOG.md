@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/SofteraPl/second-library/compare/v1.3.3...v1.4.0) (2025-08-26)
+
+
+### Features
+
+* new component samples ([8479c2a](https://github.com/SofteraPl/second-library/commit/8479c2a6eb123cd005a684753f68e6c5a61a9c40))
+
 ## [1.3.3](https://github.com/SofteraPl/second-library/compare/v1.3.2...v1.3.3) (2025-08-21)
 
 
