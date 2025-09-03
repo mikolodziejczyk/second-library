@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.0.0 (2025-09-03)
+
+
+### Features
+
+* improved workflow ([cc4de27](https://github.com/mikolodziejczyk/second-library/commit/cc4de27674a0869296d75ccb32bb0cb52341c4ba))
+* new component samples ([8479c2a](https://github.com/mikolodziejczyk/second-library/commit/8479c2a6eb123cd005a684753f68e6c5a61a9c40))
+* SomeComponent improved ([ae2acc0](https://github.com/mikolodziejczyk/second-library/commit/ae2acc0e2e144cc4ede398aa9cdcfa56197f4a5f))
+* SomeComponent improved more ([e061cb1](https://github.com/mikolodziejczyk/second-library/commit/e061cb1ceb8410e30fd7d221f665d024b4b69b18))
+* ThirdComponent added ([318e5ae](https://github.com/mikolodziejczyk/second-library/commit/318e5ae0afe85cfc25163fb5bec711e2307429d5))
+* working publish ([9227729](https://github.com/mikolodziejczyk/second-library/commit/92277290daa2435a98a7bc5ed308958e5a53db12))
+
+
+### Bug Fixes
+
+* **CI:** environment var is used ([dd0fde1](https://github.com/mikolodziejczyk/second-library/commit/dd0fde13cd442d2f7795265a3ac17911059d3ff2))
+* npmrc ([44cc2cd](https://github.com/mikolodziejczyk/second-library/commit/44cc2cdeb1bc68cbe73f2090a7dbb8e3612eb5fd))
+* only ES modules ([c769198](https://github.com/mikolodziejczyk/second-library/commit/c7691989ebf05472428ff8186bc5efa6b1697381))
+* SomeComponent gets clearer ([05a8038](https://github.com/mikolodziejczyk/second-library/commit/05a803861a1d779fea510521b3879475b7a2c76b))
+* ThirdComponent added dot in text ([2c8dd4a](https://github.com/mikolodziejczyk/second-library/commit/2c8dd4a6e6f496dc37390f96aeaa8504fd1e8f49))
+* ThirdComponent gets version ([0707391](https://github.com/mikolodziejczyk/second-library/commit/0707391168be8399ab69c00a2e90f0c7b547c935))
+
 ## [1.5.1](https://github.com/SofteraPl/second-library/compare/v1.5.0...v1.5.1) (2025-08-26)
 
 
